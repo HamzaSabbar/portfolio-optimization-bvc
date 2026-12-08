@@ -1,0 +1,16 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+.ipynb_checkpoints/
+# Keep existing documented data and model examples; do not commit new local environments.
